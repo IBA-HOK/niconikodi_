@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.niconico_dlplay" name="Niconico D&P" version="1.2.1" provider-name="User">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.yt-dlp" />
+        <import addon="tools.ffmpeg-tools" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="main.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="ja_JP">ニコニコ動画を検索・ダウンロードして再生します</summary>
+        <description lang="ja_JP">yt-dlpを利用して、ニコニコ動画を一時フォルダにダウンロードしてから再生するアドオンです。ニコニコ動画およびdアニメストア ニコニコ支店の検索機能も搭載しています。アドオン設定からアカウント情報を入力してください。LibreELEC環境に最適化されています。</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>

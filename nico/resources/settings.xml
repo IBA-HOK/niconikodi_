@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+    <category label="アカウント設定">
+        <setting id="username" type="text" label="ニコニコ動画 ユーザー名" default=""/>
+        <setting id="password" type="text" label="パスワード" option="hidden" default=""/>
+    </category>
+    <category label="動作設定">
+        <setting id="keep_files" type="bool" label="再生後にダウンロードしたファイルを保持する" default="false"/>
+        <setting type="lsep" label="保持したファイルはアドオンデータフォルダ内に保存されます。"/>
+    </category>
+</settings>

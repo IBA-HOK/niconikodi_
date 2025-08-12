@@ -1,0 +1,7 @@
+*.mp4
+*.zip
+*.log
+.venv/
+.idea/
+*.iml
+nico/resources/lib/*
